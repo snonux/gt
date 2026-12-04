@@ -47,4 +47,4 @@ package internal
 //
 //	$ gt version
 //	v0.5.2
-const Version = "v0.5.2"
+const Version = "v0.6.0"
