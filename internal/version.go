@@ -22,7 +22,7 @@
 //
 // To access the version from the main command:
 //
-//	import "github.com/snonux/gt/internal"
+//	import "git.buetow.org/gt/internal"
 //
 //	func main() {
 //	    fmt.Println("gt version", internal.Version)
@@ -39,7 +39,7 @@ package internal
 //
 // This constant is defined at build time and can be overridden during builds:
 //
-//	go build -ldflags="-X 'github.com/snonux/gt/internal.Version=v0.5.2-20260524'"
+//	go build -ldflags="-X 'git.buetow.org/gt/internal.Version=v0.5.2-20260524'"
 //
 // The version is used for the "gt version" command-line subcommand.
 //

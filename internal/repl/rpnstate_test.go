@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/snonux/gt/internal/rpn"
+	"git.buetow.org/gt/internal/rpn"
 )
 
 func TestNewRPNState(t *testing.T) {
@@ -24,8 +24,8 @@ func TestNewRPNState(t *testing.T) {
 func TestRPNStateLoadVariablesEmpty(t *testing.T) {
 	// When varStoreFile is empty, LoadVariables should return nil
 	state := &RPNState{
-		vars:      rpn.NewVariables(),
-		rpnCalc:   rpn.NewRPN(rpn.NewVariables(), nil),
+		vars:         rpn.NewVariables(),
+		rpnCalc:      rpn.NewRPN(rpn.NewVariables(), nil),
 		varStoreFile: "",
 	}
 	err := state.LoadVariables()
@@ -36,8 +36,8 @@ func TestRPNStateLoadVariablesEmpty(t *testing.T) {
 
 func TestRPNStateSaveVariablesEmpty(t *testing.T) {
 	state := &RPNState{
-		vars:        rpn.NewVariables(),
-		rpnCalc:     rpn.NewRPN(rpn.NewVariables(), nil),
+		vars:         rpn.NewVariables(),
+		rpnCalc:      rpn.NewRPN(rpn.NewVariables(), nil),
 		varStoreFile: "",
 	}
 	err := state.SaveVariables()

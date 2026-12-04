@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/snonux/gt/internal/rpn"
+	"git.buetow.org/gt/internal/rpn"
 
 	"github.com/chzyer/readline"
 )

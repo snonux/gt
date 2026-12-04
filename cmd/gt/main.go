@@ -51,10 +51,10 @@ import (
 	"os"
 	"strings"
 
-	"github.com/snonux/gt/internal"
-	"github.com/snonux/gt/internal/perc"
-	"github.com/snonux/gt/internal/repl"
-	"github.com/snonux/gt/internal/rpn"
+	"git.buetow.org/gt/internal"
+	"git.buetow.org/gt/internal/perc"
+	"git.buetow.org/gt/internal/repl"
+	"git.buetow.org/gt/internal/rpn"
 	"github.com/mattn/go-isatty"
 )
 

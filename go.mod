@@ -1,4 +1,4 @@
-module github.com/snonux/gt
+module git.buetow.org/gt
 
 go 1.26.0
 

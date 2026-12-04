@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/snonux/gt/internal/perc"
-	"github.com/snonux/gt/internal/rpn"
+	"git.buetow.org/gt/internal/perc"
+	"git.buetow.org/gt/internal/rpn"
 )
 
 // rpnPrefixes lists the command prefixes that trigger RPN evaluation.

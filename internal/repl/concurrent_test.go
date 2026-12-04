@@ -4,7 +4,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/snonux/gt/internal/rpn"
+	"git.buetow.org/gt/internal/rpn"
 )
 
 // TestConcurrentExecutor tests concurrent calls to defaultExecutor with fresh state
